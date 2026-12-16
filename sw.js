@@ -2,7 +2,7 @@
  * AkihiroLabs — ShiftPay — service worker
  * Bump CACHE whenever you change files so installed apps pick up the update.
  */
-const CACHE = 'shiftpay-v6';
+const CACHE = 'shiftpay-v7';
 const SHELL = [
   './',
   './index.html',
